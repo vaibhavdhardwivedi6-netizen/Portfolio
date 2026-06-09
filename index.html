@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vaibhav.Tech | Professional Portfolio</title>
+  <meta name="description" content="Vaibhav Dhar Dwivedi - Professional Full Stack Java Developer and Computer Science student. Explore my projects and digital experiences.">
+  <meta name="keywords" content="Vaibhav Dhar Dwivedi, Portfolio, Full Stack Developer, Java Developer, Web Development, Indore, India">
+  <meta name="author" content="Vaibhav Dhar Dwivedi">
+  <meta property="og:title" content="Vaibhav.Tech | Professional Portfolio">
+  <meta property="og:description" content="Explore the professional work of Vaibhav Dhar Dwivedi.">
+  <meta property="og:image" content="./vaibhav-final.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@400;700;900&display=swap"
+    rel="stylesheet">
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body class="light-mode">
+
+  <!-- Preloader -->
+  <div id="preloader">
+    <div class="loader"></div>
+  </div>
+
+  <!-- Scroll Progress Bar -->
+  <div id="scrollProgress"></div>
+
+  <!-- Custom Cursor Follower (Desktop only) -->
+  <div class="cursor-follower"></div>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top glass-nav" id="navbar">
+    <div class="container">
+      <a class="navbar-brand fw-bold logo-text" href="#">Vaibhav<span class="text-accent">.Tech</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <i class="fa-solid fa-bars menu-icon"></i>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav align-items-center">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">What I Do</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#qualification">Qualification</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
+            <button class="theme-toggle-btn" id="themeToggleBtn" aria-label="Toggle Theme">
+              <i class="fa-solid fa-moon"></i>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section (About) -->
+  <section id="about" class="hero-section d-flex align-items-center">
+    <div class="container text-center text-lg-start">
+      <div class="row align-items-center">
+        <div class="col-lg-6 reveal fade-left">
+          <p class="greeting-text mb-2">Hello, welcome to my portfolio!</p>
+          <h1 class="display-3 fw-bold mb-3 hero-title">I am <span class="text-accent">Vaibhav Dhar Dwivedi</span></h1>
+          <h2 class="h4 text-muted mb-4 subtitle"><span class="typing-text"></span></h2>
+          <p class="lead hero-description">
+            I have completed my Full Stack Java training and I am a professional coder.
+            Currently, I am pursuing my graduation in Computer Science from Holkar Science College.
+          </p>
+          <div class="mt-4 d-flex gap-3 justify-content-center justify-content-lg-start flex-wrap">
+            <a href="contact.html" class="btn btn-accent btn-lg premium-shadow">Hire Me</a>
+            <a href="#projects" class="btn btn-outline-accent btn-lg premium-shadow">View Work</a>
+            <a href="#" class="btn btn-accent btn-lg premium-shadow" id="downloadCV"><i class="fa-solid fa-download me-2"></i>CV</a>
+          </div>
+        </div>
+        <div class="col-lg-6 mt-5 mt-lg-0 reveal fade-right text-center">
+          <div class="hero-image-wrapper">
+            <img src="./vaibhav-final.png" alt="Vaibhav Dhar Dwivedi" class="profile-img">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- What I Do Section -->
+  <section id="services" class="py-5 section-bg">
+    <div class="container">
+      <div class="section-title text-center mb-5 reveal fade-up">
+        <h2>What <span class="text-accent">I Do</span></h2>
+        <div class="underline mx-auto"></div>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-4 reveal fade-up" style="transition-delay: 0.1s">
+          <div class="service-card p-4 h-100 premium-shadow glass-card">
+            <div class="icon-box mb-3 text-accent"><i class="fa-solid fa-chart-line fa-2x"></i></div>
+            <h4 class="mb-3">Business Strategy</h4>
+            <p>My development strategy centers around building clean, scalable, and efficient software solutions that
+              directly address real-world problems. I focus on understanding the root cause to ensure every feature is
+              purposeful and aligns with long-term growth.</p>
+          </div>
+        </div>
+        <div class="col-md-4 reveal fade-up" style="transition-delay: 0.2s">
+          <div class="service-card p-4 h-100 premium-shadow glass-card">
+            <div class="icon-box mb-3 text-accent"><i class="fa-solid fa-code fa-2x"></i></div>
+            <h4 class="mb-3">App Development</h4>
+            <p>To deliver high-quality results, I rely on modern tools, frameworks, and industry best practices. I
+              ensure every project follows a strong technical foundation, making applications fast, secure, and
+              future-ready.</p>
+          </div>
+        </div>
+        <div class="col-md-4 reveal fade-up" style="transition-delay: 0.3s">
+          <div class="service-card p-4 h-100 premium-shadow glass-card">
+            <div class="icon-box mb-3 text-accent"><i class="fa-solid fa-mobile-screen-button fa-2x"></i></div>
+            <h4 class="mb-3">Mobile Apps</h4>
+            <p>I create applications focusing on speed, stability, and real-world usability. My approach includes
+              building clean architectures ensuring optimized performance and a seamless user experience across all
+              devices.</p>
+          </div>
+        </div>
+        <div class="col-md-6 reveal fade-up" style="transition-delay: 0.4s">
+          <div class="service-card p-4 h-100 premium-shadow glass-card">
+            <div class="icon-box mb-3 text-accent"><i class="fa-solid fa-bullhorn fa-2x"></i></div>
+            <h4 class="mb-3">CEO Marketing</h4>
+            <p>I believe in leading with vision and executing with clarity. Aligning marketing efforts with a core
+              mission ensures every initiative creates measurable impact, driving organizations toward sustainable
+              growth.</p>
+          </div>
+        </div>
+        <div class="col-md-6 reveal fade-up" style="transition-delay: 0.5s">
+          <div class="service-card p-4 h-100 premium-shadow glass-card">
+            <div class="icon-box mb-3 text-accent"><i class="fa-solid fa-briefcase fa-2x"></i></div>
+            <h4 class="mb-3">Professional Portfolio</h4>
+            <p>I lead with a strategic vision focusing on brand growth and market positioning. I set clear goals and
+              create systems helping organizations scale efficiently using data and insights to drive sustainable
+              success.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="py-5">
+    <div class="container">
+      <div class="section-title text-center mb-5 reveal fade-up">
+        <h2>My <span class="text-accent">Skills</span></h2>
+        <div class="underline mx-auto"></div>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-lg-6 reveal fade-left">
+          <div class="skill-card p-4 premium-shadow glass-card h-100">
+            <h5 class="fw-bold text-accent mb-3">Crafting Digital Experiences</h5>
+            <p>I’m a passionate developer focused on building smooth, user-friendly digital experiences. Whether it's a
+              mobile application or a web interface, I believe in writing clean code and delivering impactful solutions
+              driven by curiosity and discipline.</p>
+          </div>
+        </div>
+        <div class="col-lg-6 reveal fade-right">
+          <div class="skill-card p-4 premium-shadow glass-card h-100">
+            <h5 class="fw-bold text-accent mb-3">Turning Ideas Into Solutions</h5>
+            <p>Every project is crafted with modern UI, strong logic, and performance in mind. transforming concepts
+              into fast, intuitive applications. I aim to deliver solutions creating value and leaving lasting
+              impressions.</p>
+          </div>
+        </div>
+        <div class="col-lg-6 reveal fade-left">
+          <div class="skill-card p-4 premium-shadow glass-card h-100">
+            <h5 class="fw-bold text-accent mb-3">Developer & Problem Solver</h5>
+            <p>Code isn’t just a skill—it's how I bring creativity to life. I love breaking down complex problems and
+              building flawlessly working applications. Committed to continuous learning across web, mobile, and backend
+              logic.</p>
+          </div>
+        </div>
+        <div class="col-lg-6 reveal fade-right">
+          <div class="skill-card p-4 premium-shadow glass-card h-100">
+            <h5 class="fw-bold text-accent mb-3">Building Simpler Lives</h5>
+            <p>Focusing on digital products that provide real utility and modern design. My style blends performance
+              with aesthetics, ensuring functional and user-friendly products. I believe in discipline and improving
+              every day.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Qualification Section -->
+  <section id="qualification" class="py-5 section-bg">
+    <div class="container">
+      <div class="section-title text-center mb-5 reveal fade-up">
+        <h2>My <span class="text-accent">Qualifications</span></h2>
+        <div class="underline mx-auto"></div>
+      </div>
+
+      <div class="timeline reveal fade-up">
+        <div class="row">
+          <div class="col-md-6 mb-4">
+            <div class="qualification-card p-4 premium-shadow glass-card h-100 border-start border-4 border-accent">
+              <h4 class="fw-bold"><i class="fa-solid fa-school text-accent me-2"></i> High School</h4>
+              <p class="mb-2">Saraswati Shishu Mandir Chitrangi [MP]</p>
+              <div class="score-badge mb-2">Score: 85.25%</div>
+              <p class="text-muted small">I scored 341 out of 400.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 mb-4">
+            <div class="qualification-card p-4 premium-shadow glass-card h-100 border-start border-4 border-accent">
+              <h4 class="fw-bold"><i class="fa-solid fa-graduation-cap text-accent me-2"></i> Higher Secondary</h4>
+              <p class="mb-2">Saraswati Shishu Mandir Chitrangi [MP]</p>
+              <div class="score-badge mb-2">Score: 85.4%</div>
+              <p class="text-muted small">I scored 427 out of 500.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 mb-4">
+            <div class="qualification-card p-4 premium-shadow glass-card h-100 border-start border-4 border-accent">
+              <h4 class="fw-bold"><i class="fa-solid fa-university text-accent me-2"></i> Graduation</h4>
+              <p class="mb-2">Holkar Science College [Indore, MP]</p>
+              <p class="mb-2 fw-semibold">BSc (CS) in Computer Science</p>
+              <p class="text-muted small mb-2">Expected Completion: 2026</p>
+              <div class="score-badge">6.00 CGPA</div>
+            </div>
+          </div>
+
+          <div class="col-md-6 mb-4">
+            <div class="qualification-card p-4 premium-shadow glass-card h-100 border-start border-4 border-accent">
+              <h4 class="fw-bold"><i class="fa-solid fa-laptop-code text-accent me-2"></i> Programming Skills</h4>
+              <div class="d-flex flex-wrap gap-2 mt-3">
+                <span class="tech-badge">C Language</span>
+                <span class="tech-badge">C++ Language</span>
+                <span class="tech-badge">Java</span>
+                <span class="tech-badge">HTML5</span>
+                <span class="tech-badge">CSS3</span>
+                <span class="tech-badge">JavaScript</span>
+                <span class="tech-badge">Bootstrap</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="py-5">
+    <div class="container">
+      <div class="section-title text-center mb-5 reveal fade-up">
+        <h2>My <span class="text-accent">Projects</span></h2>
+        <div class="underline mx-auto"></div>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6 reveal fade-up" style="transition-delay: 0.1s">
+          <div class="project-card premium-shadow">
+            <div class="project-img position-relative"
+              style="background-image: url(./compatto\ photo.jpeg); background-size: cover; background-position: center;">
+              <span class="badge bg-accent position-absolute top-0 end-0 m-3 pulse-badge">Featured</span>
+            </div>
+            <div class="project-info p-4 glass-card">
+              <h4 class="fw-bold">Compatto-WEB</h4>
+              <p class="text-muted small">Furniture E-Commerce  Website</p>
+              <a href="https://compatto-web.vercel.app/" class="btn btn-sm btn-outline-accent mt-2">View Details <i
+                  class="fa-solid fa-arrow-right ms-1"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 reveal fade-up" style="transition-delay: 0.2s">
+          <div class="project-card premium-shadow">
+            <div class="project-img"
+              style="background-image: url(./EMS.jpeg); background-size: cover; background-position: center;">
+            </div>
+            <div class="project-info p-4 glass-card">
+              <h4 class="fw-bold">Employee-Management-System</h4>
+              <p class="text-muted small">Developed a full-stack Employee Management System (EMS) with secure authentication, role-based access, and features for managing employees, job postings, applications, and profiles through a responsive dashboard.</p>
+              <a href="https://gills-hr-ems-1.onrender.com" class="btn btn-sm btn-outline-accent mt-2">View Details <i
+                  class="fa-solid fa-arrow-right ms-1"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 reveal fade-up" style="transition-delay: 0.3s">
+          <div class="project-card premium-shadow">
+            <div class="project-img"
+              style="background-image: url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=500&q=80'); background-size: cover; background-position: center;">
+            </div>
+            <div class="project-info p-4 glass-card">
+              <h4 class="fw-bold">Marquee Table</h4>
+              <p class="text-muted small">Interactive Data Presentation</p>
+              <a href="#" class="btn btn-sm btn-outline-accent mt-2">View Details <i
+                  class="fa-solid fa-arrow-right ms-1"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- Footer -->
+  <footer class="glass-footer pt-5 pb-3">
+    <div class="container">
+      <div class="row g-4 mb-4">
+        <div class="col-lg-4 col-md-6">
+          <h3 class="fw-bold mb-3 logo-text">Vaibhav<span class="text-accent">.Tech</span></h3>
+          <p class="text-muted pe-4">A professional coder creating beautiful, scalable, and responsive digital
+            experiences.</p>
+          <div class="social-links d-flex gap-3 mt-4">
+            <a href="#" class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" class="social-icon" aria-label="Github"><i class="fa-brands fa-github"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-2 col-md-6">
+          <h5 class="fw-bold mb-3 text-main">Quick Links</h5>
+          <ul class="list-unstyled footer-links">
+            <li class="mb-2"><a href="#about">About</a></li>
+            <li class="mb-2"><a href="#services">What I Do</a></li>
+            <li class="mb-2"><a href="#projects">Projects</a></li>
+            <li class="mb-2"><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h5 class="fw-bold mb-3 text-main">Services</h5>
+          <ul class="list-unstyled footer-links text-muted">
+            <li class="mb-2">Web Development</li>
+            <li class="mb-2">App Development</li>
+            <li class="mb-2">Business Strategy</li>
+            <li class="mb-2">CEO Marketing</li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h5 class="fw-bold mb-3 text-main">Contact</h5>
+          <ul class="list-unstyled footer-contact">
+            <li class="mb-2 text-muted"><i class="fa-solid fa-location-dot me-2 text-accent"></i> Indore, MP, India</li>
+            <li class="mb-2"><a href="mailto:vaibhavdhardwivedi6@gmail.com" class="text-muted"><i
+                  class="fa-solid fa-envelope me-2 text-accent"></i> vaibhavdhardwivedi6@gmail...</a></li>
+            <li class="mb-2"><a href="tel:+916268414480" class="text-muted"><i
+                  class="fa-solid fa-phone me-2 text-accent"></i> +91 6268414480</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="text-center pt-4 border-top border-glass">
+        <p class="mb-0 fw-semibold text-muted">© 2026 Vaibhav.Tech. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button id="backToTop" title="Go to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Bootstrap JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Custom Script -->
+  <script src="./script.js"></script>
+</body>
+
+</html>
